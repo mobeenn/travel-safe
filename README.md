@@ -47,9 +47,7 @@ export default {
 Then open **`src/index.css`** and replace everything with:
 
 ```css
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 ```
 
 ---
@@ -61,7 +59,8 @@ travelsafe/
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.jsx
-│   │   └── TravelSafetyHero.jsx
+|   |   ├── hero
+│   │   └──└──TravelSafetyHero.jsx
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── index.css
@@ -92,12 +91,11 @@ npm run build
 
 ## 🧰 Packages Used
 
-| Purpose            | Package                                  | Description                    |
-| ------------------ | ---------------------------------------- | ------------------------------ |
-| ⚛️ React Framework | `react`, `react-dom`, `vite`             | Core setup                     |
-| 🎨 Styling         | `tailwindcss`, `postcss`, `autoprefixer` | Utility-first CSS              |
-| ✨ Animations      | `framer-motion`                          | Smooth component animations    |
-| 🔣 Icons           | `lucide-react`                           | Beautiful open-source icon set |
+| Purpose            | Package                      | Description                    |
+| ------------------ | ---------------------------- | ------------------------------ |
+| ⚛️ React Framework | `react`, `react-dom`, `vite` | Core setup                     |
+| ✨ Animations      | `framer-motion`              | Smooth component animations    |
+| 🔣 Icons           | `lucide-react`               | Beautiful open-source icon set |
 
 ---
 

@@ -20,7 +20,7 @@ export default function Navbar() {
          className="fixed top-4 left-0 right-0 z-50 flex justify-center"
       >
          <div
-            className={`flex items-center justify-between md:justify-evenly ${
+            className={`flex justify-between md:justify-evenly ${
                scrolled
                   ? "w-[90%] md:w-[800px] rounded-4xl"
                   : "w-[95%] lg:w-full"
